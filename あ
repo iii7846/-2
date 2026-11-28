@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介ポートフォリオ</title>
+</head>
+<body>
+
+    <h1>ポートフォリオ</h1>
+
+    <h2>自己紹介</h2>
+    <p>名前：無名</p>
+    <p>よく声がでかいと言われます！！</p>
+    <p>よろしくお願いします。</p>
+
+    <h2>特技・スキル</h2>
+    <ul>
+        <li>動画編集</li>
+        <li>画像・サムネイル制作</li>
+        <li>Web制作</li>
+    </ul>
+
+    <h2>作品紹介</h2>
+
+    <h3>動画編集</h3>
+    <p>動画編集で制作した作品を紹介します。</p>
+
+    <h3>Web制作</h3>
+    <p>Web制作で作成した作品を紹介します。</p>
+
+</body>
+</html>
